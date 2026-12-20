@@ -1,0 +1,232 @@
+{
+ "_doc": "Random style+colour per NPC (seed 20261219). Every one of the 8 colours is used at least once across NPCs. Wolcen and Quill are bespoke single GLBs (hair baked into wolcen_dequant.glb / quill_dequant.glb) and are NOT covered. Holt, Myrine, Laya, Orithya, Sable (wild_npcs.json) have no glb field in the data, so no body to fit: NOT covered, Engineer to say which body they use.",
+ "npcs": [
+  {
+   "name": "Orrin",
+   "body": "male_regular",
+   "style": "m_slick",
+   "colour": "dark_blonde",
+   "hair_glb": "m_slick__male_regular.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/m_slick__male_regular.glb",
+   "current_hair": "bald body (male_regular.glb)",
+   "engineer_action": "add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/m_slick__male_regular.glb",
+    "hide_meshes_add": [],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#A68556",
+   "albedo_color_cap": "#94764C"
+  },
+  {
+   "name": "Bram",
+   "body": "male_brute_muscular",
+   "style": "m_crop",
+   "colour": "blonde",
+   "hair_glb": "m_crop__male_brute_muscular.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/m_crop__male_brute_muscular.glb",
+   "current_hair": "bald body (male_brute_muscular.glb)",
+   "engineer_action": "add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/m_crop__male_brute_muscular.glb",
+    "hide_meshes_add": [],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#E3C387",
+   "albedo_color_cap": "#CBAE78"
+  },
+  {
+   "name": "Wynn",
+   "body": "male_regular",
+   "style": "m_crop",
+   "colour": "dark_brown",
+   "hair_glb": "m_crop__male_regular.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/m_crop__male_regular.glb",
+   "current_hair": "bald body (coast_npcs.json, male_regular.glb)",
+   "engineer_action": "add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/m_crop__male_regular.glb",
+    "hide_meshes_add": [],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#37271E",
+   "albedo_color_cap": "#302219"
+  },
+  {
+   "name": "Ysara",
+   "body": "ysara_body",
+   "style": "f_bob",
+   "colour": "brown",
+   "hair_glb": "f_bob__ysara_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_bob__ysara_body.glb",
+   "current_hair": "BAKED: body glb npc_ysara_body_hair.glb contains mesh ysara_locks",
+   "engineer_action": "hide mesh ysara_locks, add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_bob__ysara_body.glb",
+    "hide_meshes_add": [
+     "ysara_locks"
+    ],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#6A4D35",
+   "albedo_color_cap": "#5F442E"
+  },
+  {
+   "name": "Ilyra",
+   "body": "ilyra_body",
+   "style": "f_long_a",
+   "colour": "grey_silver",
+   "hair_glb": "f_long_a__ilyra_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_a__ilyra_body.glb",
+   "current_hair": "BAKED: masters/npc_ilyra_body_hair_v2.glb contains mesh ilyra_locks",
+   "engineer_action": "hide mesh ilyra_locks, add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_long_a__ilyra_body.glb",
+    "hide_meshes_add": [
+     "ilyra_locks"
+    ],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#A5A5AC",
+   "albedo_color_cap": "#939399"
+  },
+  {
+   "name": "Mira",
+   "body": "mira_body",
+   "style": "f_long_b",
+   "colour": "black",
+   "hair_glb": "f_long_b__mira_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_b__mira_body.glb",
+   "current_hair": "BAKED: npc_mira_body_hair.glb contains mesh mira_locks",
+   "engineer_action": "hide mesh mira_locks, add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_long_b__mira_body.glb",
+    "hide_meshes_add": [
+     "mira_locks"
+    ],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#121010",
+   "albedo_color_cap": "#0F0D0D"
+  },
+  {
+   "name": "Ness",
+   "body": "ness_body",
+   "style": "f_bob",
+   "colour": "strawberry_red",
+   "hair_glb": "f_bob__ness_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_bob__ness_body.glb",
+   "current_hair": "BAKED: npc_ness_body_hair.glb contains mesh ness_locks",
+   "engineer_action": "hide mesh ness_locks, add hair GLB to extra",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_bob__ness_body.glb",
+    "hide_meshes_add": [
+     "ness_locks"
+    ],
+    "extra_remove": []
+   },
+   "albedo_color_cards": "#CA7255",
+   "albedo_color_cap": "#B4664B"
+  },
+  {
+   "name": "Ayla",
+   "body": "ayla_body",
+   "style": "f_long_a",
+   "colour": "red",
+   "hair_glb": "f_long_a__ayla_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_a__ayla_body.glb",
+   "current_hair": "separate hair piece in extra: pieces/npc_f_ayla_hair_v3kskel.glb (body has no hair)",
+   "engineer_action": "REPLACE that extra entry with the new hair GLB",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_long_a__ayla_body.glb",
+    "hide_meshes_add": [],
+    "extra_remove": [
+     "pieces/npc_f_ayla_hair_v3kskel.glb"
+    ]
+   },
+   "albedo_color_cards": "#8F3221",
+   "albedo_color_cap": "#802C1C"
+  },
+  {
+   "name": "Bel",
+   "body": "bel_body",
+   "style": "f_long_a",
+   "colour": "brown",
+   "hair_glb": "f_long_a__bel_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_a__bel_body.glb",
+   "current_hair": "separate hair piece in extra: npc_bel_hair_v3kskel.glb (body has no hair)",
+   "engineer_action": "REPLACE that extra entry with the new hair GLB",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_long_a__bel_body.glb",
+    "hide_meshes_add": [],
+    "extra_remove": [
+     "npc_bel_hair_v3kskel.glb"
+    ]
+   },
+   "albedo_color_cards": "#6A4D35",
+   "albedo_color_cap": "#5F442E"
+  },
+  {
+   "name": "Rohesia",
+   "body": "rohesia_body",
+   "style": "f_bob",
+   "colour": "dark_blonde",
+   "hair_glb": "f_bob__rohesia_body.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_bob__rohesia_body.glb",
+   "current_hair": "separate hair piece in extra: npc_rohesia_hair_v3kskel.glb (body has no hair)",
+   "engineer_action": "REPLACE that extra entry with the new hair GLB",
+   "martsirt_npcs_json": {
+    "extra_add": "res://assets/sa/characters_art/hair/modular_v3/f_bob__rohesia_body.glb",
+    "hide_meshes_add": [],
+    "extra_remove": [
+     "npc_rohesia_hair_v3kskel.glb"
+    ]
+   },
+   "albedo_color_cards": "#A68556",
+   "albedo_color_cap": "#94764C"
+  }
+ ],
+ "heroes": [
+  {
+   "body": "player_warrior",
+   "default_style": "m_slick",
+   "default_colour": "grey_silver",
+   "hair_glb": "m_slick__player_warrior.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/m_slick__player_warrior.glb",
+   "note": "hero.gd has no hair step yet; all 3 styles of that gender exist for this body, all 8 colours are valid for any style (character-select option)."
+  },
+  {
+   "body": "player_necromancer",
+   "default_style": "m_crop",
+   "default_colour": "dark_brown",
+   "hair_glb": "m_crop__player_necromancer.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/m_crop__player_necromancer.glb",
+   "note": "hero.gd has no hair step yet; all 3 styles of that gender exist for this body, all 8 colours are valid for any style (character-select option)."
+  },
+  {
+   "body": "player_archer",
+   "default_style": "f_long_a",
+   "default_colour": "strawberry_red",
+   "hair_glb": "f_long_a__player_archer.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_a__player_archer.glb",
+   "note": "hero.gd has no hair step yet; all 3 styles of that gender exist for this body, all 8 colours are valid for any style (character-select option)."
+  },
+  {
+   "body": "player_elementalist",
+   "default_style": "f_long_a",
+   "default_colour": "black",
+   "hair_glb": "f_long_a__player_elementalist.glb",
+   "path_in_repo": "characters_art/hair/modular_v3/f_long_a__player_elementalist.glb",
+   "note": "hero.gd has no hair step yet; all 3 styles of that gender exist for this body, all 8 colours are valid for any style (character-select option)."
+  }
+ ],
+ "not_covered": [
+  "Wolchen (wolcen_dequant.glb, bespoke)",
+  "Quill (quill_dequant.glb, bespoke)",
+  "Holt",
+  "Myrine",
+  "Laya",
+  "Orithya",
+  "Sable (wild_npcs.json, no glb in data)"
+ ]
+}

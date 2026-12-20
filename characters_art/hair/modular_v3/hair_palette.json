@@ -1,0 +1,239 @@
+{
+ "_doc": "Hair tint system for hair_modular_v3. Textures are neutral grayscale (mean linear 0.72), so material colour = texture x tint. In Godot set albedo_color = cards_albedo.srgb_hex on the hair-card surface and cap_albedo.srgb_hex on the *_cap surface (the glTF importer maps baseColorFactor to albedo_color the same way; linear values are the glTF baseColorFactor). target_hex is the intended on-screen strand colour; cap roots are 22% darker in linear light.",
+ "texture_mean_linear": 0.72,
+ "cap_root_multiplier_linear": 0.78,
+ "colours": {
+  "blonde": {
+   "target_hex": "#C4A874",
+   "cards_albedo": {
+    "srgb_hex": "#E3C387",
+    "srgb": [
+     0.88944,
+     0.76353,
+     0.5297
+    ],
+    "linear": [
+     0.76668,
+     0.54385,
+     0.24257
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#CBAE78",
+    "srgb": [
+     0.79656,
+     0.68303,
+     0.47219
+    ],
+    "linear": [
+     0.59801,
+     0.4242,
+     0.1892
+    ]
+   }
+  },
+  "dark_blonde": {
+   "target_hex": "#8F7249",
+   "cards_albedo": {
+    "srgb_hex": "#A68556",
+    "srgb": [
+     0.65111,
+     0.5207,
+     0.33633
+    ],
+    "linear": [
+     0.3815,
+     0.23371,
+     0.09254
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#94764C",
+    "srgb": [
+     0.58167,
+     0.46409,
+     0.29785
+    ],
+    "linear": [
+     0.29757,
+     0.18229,
+     0.07218
+    ]
+   }
+  },
+  "brown": {
+   "target_hex": "#5B412C",
+   "cards_albedo": {
+    "srgb_hex": "#6A4D35",
+    "srgb": [
+     0.41728,
+     0.30036,
+     0.20593
+    ],
+    "linear": [
+     0.1453,
+     0.07342,
+     0.03498
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#5F442E",
+    "srgb": [
+     0.37083,
+     0.26541,
+     0.18027
+    ],
+    "linear": [
+     0.11333,
+     0.05727,
+     0.02729
+    ]
+   }
+  },
+  "dark_brown": {
+   "target_hex": "#2E2018",
+   "cards_albedo": {
+    "srgb_hex": "#37271E",
+    "srgb": [
+     0.21492,
+     0.15197,
+     0.11599
+    ],
+    "linear": [
+     0.03795,
+     0.02006,
+     0.01269
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#302219",
+    "srgb": [
+     0.18838,
+     0.13161,
+     0.09917
+    ],
+    "linear": [
+     0.0296,
+     0.01565,
+     0.0099
+    ]
+   }
+  },
+  "black": {
+   "target_hex": "#0E0C0C",
+   "cards_albedo": {
+    "srgb_hex": "#121010",
+    "srgb": [
+     0.07102,
+     0.06203,
+     0.06203
+    ],
+    "linear": [
+     0.0061,
+     0.00511,
+     0.00511
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#0F0D0D",
+    "srgb": [
+     0.05863,
+     0.05052,
+     0.05052
+    ],
+    "linear": [
+     0.00476,
+     0.00398,
+     0.00398
+    ]
+   }
+  },
+  "red": {
+   "target_hex": "#7B2A1B",
+   "cards_albedo": {
+    "srgb_hex": "#8F3221",
+    "srgb": [
+     0.56118,
+     0.19693,
+     0.12948
+    ],
+    "linear": [
+     0.2751,
+     0.03216,
+     0.01522
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#802C1C",
+    "srgb": [
+     0.50058,
+     0.17216,
+     0.11134
+    ],
+    "linear": [
+     0.21458,
+     0.02508,
+     0.01187
+    ]
+   }
+  },
+  "strawberry_red": {
+   "target_hex": "#AE6248",
+   "cards_albedo": {
+    "srgb_hex": "#CA7255",
+    "srgb": [
+     0.79051,
+     0.44876,
+     0.33184
+    ],
+    "linear": [
+     0.58787,
+     0.16964,
+     0.09
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#B4664B",
+    "srgb": [
+     0.70736,
+     0.39921,
+     0.29379
+    ],
+    "linear": [
+     0.45854,
+     0.13232,
+     0.0702
+    ]
+   }
+  },
+  "grey_silver": {
+   "target_hex": "#8E8E94",
+   "cards_albedo": {
+    "srgb_hex": "#A5A5AC",
+    "srgb": [
+     0.64661,
+     0.64661,
+     0.6736
+    ],
+    "linear": [
+     0.37569,
+     0.37569,
+     0.4113
+    ]
+   },
+   "cap_albedo": {
+    "srgb_hex": "#939399",
+    "srgb": [
+     0.57761,
+     0.57761,
+     0.60194
+    ],
+    "linear": [
+     0.29304,
+     0.29304,
+     0.32082
+    ]
+   }
+  }
+ }
+}
