@@ -10,8 +10,8 @@ Maintained by Sounds Of Sanctuary. All audio is original (synthesized from scrat
 | `audio/dread/overworld_theme.m4a` | Overworld theme v1 |
 | `audio/dread/overworld_theme.ogg` | Overworld theme v1 |
 | `audio/dungeon/crypt_theme.ogg` | Crypt / church dungeon / cellar theme v2 |
-| `audio/town/martsirt_theme.m4a` | Martsirt town theme v5 (Act I hub) |
-| `audio/town/martsirt_theme.ogg` | Martsirt town theme v5 (Act I hub) |
+| `audio/town/martsirt_theme.m4a` | Martsirt town theme v5c (Act I hub; background bed softened 2:20-4:50, 2027-01-01) |
+| `audio/town/martsirt_theme.ogg` | Martsirt town theme v5c (Act I hub; background bed softened 2:20-4:50, 2027-01-01) |
 
 ## SFX (APPROVED by Brian 2026-11-02, batches B1 and B2, 230 files, Ogg Vorbis 44.1 kHz mono, peak <= -1 dBTP)
 
